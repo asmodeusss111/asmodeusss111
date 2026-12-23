@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 220" role="img" aria-label="MC Crash Analyzer: Finds the cause of a Minecraft server crash from its report, and reads Spark profiles. Paper, Purpur, Folia, Fabric, Forge.">
+<rect x=".5" y=".5" width="589" height="219" rx="14" fill="#0c0e12" stroke="#222833"/>
+<text x="32" y="58" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="27" font-weight="650" fill="#eceff3">MC Crash Analyzer</text>
+<text x="32" y="98" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#8d96a3">Finds the cause of a Minecraft server crash</text><text x="32" y="125" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#8d96a3">from its report, and reads Spark profiles.</text><text x="32" y="152" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#8d96a3">Paper, Purpur, Folia, Fabric, Forge.</text>
+<text x="32" y="190" font-family="ui-monospace,'Cascadia Mono',Consolas,Menlo,monospace" font-size="15" fill="#86adff">TypeScript, Java, Spring Boot</text>
+</svg>
